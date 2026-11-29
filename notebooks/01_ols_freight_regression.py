@@ -9,7 +9,7 @@ from sqlalchemy import create_engine
 from sklearn.model_selection import train_test_split
 from sklearn.metrics import r2_score, root_mean_squared_error
 
-# 1. REPRODUCIBILITY & PATHS (Stage 2 Rubric Requirement 1 & 3)
+# 1. REPRODUCIBILITY & PATHS
 np.random.seed(42)
 RANDOM_STATE = 42
 
@@ -18,7 +18,7 @@ SQL_DIR = PROJECT_ROOT / "sql"
 OUTPUT_DIR = PROJECT_ROOT / "outputs"
 OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
 
-# 2. LOAD DATA FROM PARTNER'S .SQL FILE (Requirement 2: No hardcoded SQL)
+# 2. LOAD DATA
 sql_path = SQL_DIR / "shipping_cost_data.sql"
 assert sql_path.exists(), f"SQL file not found: {sql_path}"
 print(f"Loading SQL query from: {sql_path.name}")
@@ -56,7 +56,7 @@ df["category_grouped"] = np.where(
     "other"
 )
 
-# 4. 80/20 TRAIN / TEST SPLIT (Stage 1 Charter Section 4)
+# 4. 80/20 TRAIN / TEST SPLIT 
 train_df, test_df = train_test_split(
     df, test_size=0.20, random_state=RANDOM_STATE
 )
@@ -72,7 +72,7 @@ ols_model = smf.ols(formula=formula, data=train_df).fit()
 # Save full statsmodels summary to outputs/
 (OUTPUT_DIR / "ols_model_summary.txt").write_text(ols_model.summary().as_text())
 
-# 6. EVALUATE ON HELD-OUT TEST SET (R², Adjusted R², RMSE)
+# 6. EVALUATE ON HELD-OUT TEST SET 
 test_preds = ols_model.predict(test_df)
 test_r2 = r2_score(test_df["freight_value"], test_preds)
 n_test = len(test_df)

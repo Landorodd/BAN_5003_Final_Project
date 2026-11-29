@@ -4,7 +4,7 @@ Dep. Variable:          freight_value   R-squared:                       0.548
 Model:                            OLS   Adj. R-squared:                  0.547
 Method:                 Least Squares   F-statistic:                     1704.
 Date:                Sun, 29 Nov 2026   Prob (F-statistic):               0.00
-Time:                        07:39:32   Log-Likelihood:            -3.3962e+05
+Time:                        07:48:18   Log-Likelihood:            -3.3962e+05
 No. Observations:               90099   AIC:                         6.794e+05
 Df Residuals:                   90034   BIC:                         6.800e+05
 Df Model:                          64                                         
