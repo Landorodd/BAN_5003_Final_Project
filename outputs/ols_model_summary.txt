@@ -1,0 +1,90 @@
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:          freight_value   R-squared:                       0.548
+Model:                            OLS   Adj. R-squared:                  0.547
+Method:                 Least Squares   F-statistic:                     1704.
+Date:                Sun, 29 Nov 2026   Prob (F-statistic):               0.00
+Time:                        07:39:32   Log-Likelihood:            -3.3962e+05
+No. Observations:               90099   AIC:                         6.794e+05
+Df Residuals:                   90034   BIC:                         6.800e+05
+Df Model:                          64                                         
+Covariance Type:            nonrobust                                         
+==============================================================================================================================================
+                                                                                 coef    std err          t      P>|t|      [0.025      0.975]
+----------------------------------------------------------------------------------------------------------------------------------------------
+Intercept                                                                     15.8409      0.327     48.455      0.000      15.200      16.482
+C(category_grouped)[T.alimentos]                                               0.7463      0.722      1.034      0.301      -0.669       2.161
+C(category_grouped)[T.automotivo]                                              0.2251      0.389      0.578      0.563      -0.538       0.988
+C(category_grouped)[T.bebes]                                                  -0.2375      0.413     -0.574      0.566      -1.048       0.573
+C(category_grouped)[T.beleza_saude]                                            0.4424      0.349      1.267      0.205      -0.242       1.127
+C(category_grouped)[T.brinquedos]                                             -1.3241      0.389     -3.401      0.001      -2.087      -0.561
+C(category_grouped)[T.cama_mesa_banho]                                         0.7211      0.353      2.042      0.041       0.029       1.413
+C(category_grouped)[T.casa_construcao]                                         0.3258      0.638      0.511      0.609      -0.924       1.575
+C(category_grouped)[T.consoles_games]                                          1.0665      0.496      2.152      0.031       0.095       2.038
+C(category_grouped)[T.construcao_ferramentas_construcao]                      -0.4543      0.557     -0.816      0.414      -1.545       0.637
+C(category_grouped)[T.cool_stuff]                                             -0.9669      0.402     -2.406      0.016      -1.755      -0.179
+C(category_grouped)[T.eletrodomesticos]                                        1.3404      0.570      2.353      0.019       0.224       2.457
+C(category_grouped)[T.eletronicos]                                             0.6513      0.404      1.613      0.107      -0.140       1.443
+C(category_grouped)[T.eletroportateis]                                         0.4813      0.634      0.760      0.448      -0.761       1.723
+C(category_grouped)[T.esporte_lazer]                                          -0.4587      0.355     -1.292      0.196      -1.154       0.237
+C(category_grouped)[T.fashion_bolsas_e_acessorios]                             0.8239      0.427      1.928      0.054      -0.014       1.661
+C(category_grouped)[T.ferramentas_jardim]                                     -1.2222      0.402     -3.037      0.002      -2.011      -0.433
+C(category_grouped)[T.informatica_acessorios]                                  0.7740      0.357      2.168      0.030       0.074       1.474
+C(category_grouped)[T.instrumentos_musicais]                                  -0.0500      0.634     -0.079      0.937      -1.293       1.193
+C(category_grouped)[T.livros_interesse_geral]                                 -0.1235      0.765     -0.161      0.872      -1.622       1.375
+C(category_grouped)[T.malas_acessorios]                                       -0.7693      0.551     -1.395      0.163      -1.850       0.311
+C(category_grouped)[T.moveis_decoracao]                                       -0.6712      0.361     -1.861      0.063      -1.378       0.036
+C(category_grouped)[T.moveis_escritorio]                                      -3.7987      0.803     -4.728      0.000      -5.373      -2.224
+C(category_grouped)[T.moveis_sala]                                            -2.6655      0.951     -2.802      0.005      -4.530      -0.801
+C(category_grouped)[T.other]                                                  -0.3005      0.367     -0.818      0.413      -1.020       0.419
+C(category_grouped)[T.papelaria]                                              -0.5521      0.447     -1.234      0.217      -1.429       0.325
+C(category_grouped)[T.perfumaria]                                             -0.0637      0.409     -0.156      0.876      -0.865       0.738
+C(category_grouped)[T.pet_shop]                                               -0.7226      0.449     -1.609      0.108      -1.603       0.158
+C(category_grouped)[T.relogios_presentes]                                      0.4723      0.372      1.269      0.204      -0.257       1.202
+C(category_grouped)[T.telefonia]                                               1.5701      0.396      3.969      0.000       0.795       2.346
+C(category_grouped)[T.utilidades_domesticas]                                  -0.8429      0.368     -2.288      0.022      -1.565      -0.121
+product_weight_kg                                                              0.7881      0.088      8.979      0.000       0.616       0.960
+product_weight_kg:C(category_grouped)[T.alimentos]                             0.8796      0.573      1.536      0.125      -0.243       2.002
+product_weight_kg:C(category_grouped)[T.automotivo]                            0.6450      0.097      6.653      0.000       0.455       0.835
+product_weight_kg:C(category_grouped)[T.bebes]                                 0.0503      0.097      0.520      0.603      -0.139       0.240
+product_weight_kg:C(category_grouped)[T.beleza_saude]                          1.6199      0.096     16.808      0.000       1.431       1.809
+product_weight_kg:C(category_grouped)[T.brinquedos]                            0.3778      0.106      3.564      0.000       0.170       0.586
+product_weight_kg:C(category_grouped)[T.cama_mesa_banho]                      -0.1296      0.095     -1.372      0.170      -0.315       0.056
+product_weight_kg:C(category_grouped)[T.casa_construcao]                       0.6790      0.132      5.160      0.000       0.421       0.937
+product_weight_kg:C(category_grouped)[T.consoles_games]                        0.7780      0.308      2.526      0.012       0.174       1.382
+product_weight_kg:C(category_grouped)[T.construcao_ferramentas_construcao]     1.0074      0.121      8.328      0.000       0.770       1.245
+product_weight_kg:C(category_grouped)[T.cool_stuff]                            0.5312      0.102      5.210      0.000       0.331       0.731
+product_weight_kg:C(category_grouped)[T.eletrodomesticos]                      0.3710      0.140      2.657      0.008       0.097       0.645
+product_weight_kg:C(category_grouped)[T.eletronicos]                           0.9194      0.141      6.518      0.000       0.643       1.196
+product_weight_kg:C(category_grouped)[T.eletroportateis]                       0.1016      0.134      0.761      0.447      -0.160       0.363
+product_weight_kg:C(category_grouped)[T.esporte_lazer]                         0.9894      0.094     10.482      0.000       0.804       1.174
+product_weight_kg:C(category_grouped)[T.fashion_bolsas_e_acessorios]           0.4939      0.262      1.888      0.059      -0.019       1.007
+product_weight_kg:C(category_grouped)[T.ferramentas_jardim]                    1.2819      0.103     12.419      0.000       1.080       1.484
+product_weight_kg:C(category_grouped)[T.informatica_acessorios]                1.3079      0.111     11.738      0.000       1.089       1.526
+product_weight_kg:C(category_grouped)[T.instrumentos_musicais]                 0.9383      0.136      6.920      0.000       0.673       1.204
+product_weight_kg:C(category_grouped)[T.livros_interesse_geral]                2.3912      0.640      3.738      0.000       1.137       3.645
+product_weight_kg:C(category_grouped)[T.malas_acessorios]                      0.3267      0.099      3.316      0.001       0.134       0.520
+product_weight_kg:C(category_grouped)[T.moveis_decoracao]                      0.6519      0.093      7.023      0.000       0.470       0.834
+product_weight_kg:C(category_grouped)[T.moveis_escritorio]                     0.5194      0.105      4.946      0.000       0.314       0.725
+product_weight_kg:C(category_grouped)[T.moveis_sala]                           1.1260      0.127      8.869      0.000       0.877       1.375
+product_weight_kg:C(category_grouped)[T.other]                                 0.8910      0.092      9.668      0.000       0.710       1.072
+product_weight_kg:C(category_grouped)[T.papelaria]                            -0.1905      0.114     -1.673      0.094      -0.414       0.033
+product_weight_kg:C(category_grouped)[T.perfumaria]                            0.9725      0.319      3.045      0.002       0.347       1.598
+product_weight_kg:C(category_grouped)[T.pet_shop]                              0.2750      0.102      2.697      0.007       0.075       0.475
+product_weight_kg:C(category_grouped)[T.relogios_presentes]                   -0.5646      0.186     -3.036      0.002      -0.929      -0.200
+product_weight_kg:C(category_grouped)[T.telefonia]                            -0.1639      0.556     -0.295      0.768      -1.254       0.926
+product_weight_kg:C(category_grouped)[T.utilidades_domesticas]                 0.4627      0.092      5.039      0.000       0.283       0.643
+product_volume_cm3                                                             0.0002   2.71e-06     70.840      0.000       0.000       0.000
+price                                                                          0.0160      0.000     75.349      0.000       0.016       0.016
+same_state                                                                    -9.7552      0.073   -133.079      0.000      -9.899      -9.612
+==============================================================================
+Omnibus:                    87359.691   Durbin-Watson:                   2.008
+Prob(Omnibus):                  0.000   Jarque-Bera (JB):         12806796.645
+Skew:                           4.345   Prob(JB):                         0.00
+Kurtosis:                      60.757   Cond. No.                     1.49e+06
+==============================================================================
+
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.
+[2] The condition number is large, 1.49e+06. This might indicate that there are
+strong multicollinearity or other numerical problems.

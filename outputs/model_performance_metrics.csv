@@ -1,0 +1,8 @@
+metric,value
+Train_R2,0.5477
+Train_Adj_R2,0.5474
+Test_R2,0.5552
+Test_Adj_R2,0.5539
+Test_RMSE_BRL,11.081
+N_Train,90099.0
+N_Test,22525.0
